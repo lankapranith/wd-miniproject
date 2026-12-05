@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CUPRUM — an ultra-premium micro-lot roastery. Competition-grade coffee, bespoke water chemistry, precision extraction."
+    />
+    <title>CUPRUM — Micro-Lot Roastery</title>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ============ Sticky Header ============ -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top">Cuprum</a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#philosophy">Philosophy</a>
+          <a href="#menu">Menu</a>
+          <a href="#space">The Space</a>
+          <a href="#visit">Visit</a>
+        </nav>
+
+        <a class="btn btn-header" href="#reserve-modal">Reserve a Tasting</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ Hero ============ -->
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow mono">MICRO-LOT ROASTERY // EST. 2026</p>
+          <h1>Yes, it&rsquo;s $14 a&nbsp;cup. Taste&nbsp;why.</h1>
+          <p class="hero-sub">
+            Direct-trade competition-grade microlots, custom-mineralized water, and zero
+            compromises. Engineered for people who actually care what&rsquo;s in the cup.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#menu">Explore the Menu</a>
+            <a class="text-link" href="#philosophy">Why it costs more</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://images.pexels.com/photos/4403656/pexels-photo-4403656.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+            alt="A kettle pours water over a slow-drip pour-over extraction against a dark background"
+            width="940" height="650" loading="eager"
+          />
+        </div>
+      </section>
+
+      <!-- ============ Press Strip ============ -->
+      <section class="press" aria-label="Featured in">
+        <p class="press-item">Sprudge</p>
+        <p class="press-item">Monocle</p>
+        <p class="press-item">Architectural Digest</p>
+        <p class="press-item">Eater</p>
+      </section>
+
+      <!-- ============ Philosophy ============ -->
+      <section class="section" id="philosophy">
+        <div class="section-head">
+          <p class="eyebrow mono">WHY IT COSTS MORE</p>
+          <h2>Three reasons the price is the price.</h2>
+        </div>
+
+        <div class="philosophy-grid">
+          <article class="philosophy-item">
+            <p class="item-number mono">01</p>
+            <h3>Top 0.1% Green Beans</h3>
+            <p>
+              We buy 90+ point COE (Cup of Excellence) lots directly from single-estate farmers at
+              4x commodity prices.
+            </p>
+          </article>
+          <article class="philosophy-item">
+            <p class="item-number mono">02</p>
+            <h3>Bespoke Water Chemistry</h3>
+            <p>
+              Coffee is 98.5% water. We strip local tap via reverse osmosis and remineralize to
+              exact magnesium and bicarbonate ratios per roast.
+            </p>
+          </article>
+          <article class="philosophy-item">
+            <p class="item-number mono">03</p>
+            <h3>Precision Extraction</h3>
+            <p>
+              Roasted in small 3kg batches, rested for 21 days, and brewed to order using
+              refractometer-verified TDS targets.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ Menu (dark) ============ -->
+      <section class="section menu" id="menu">
+        <!-- Hidden radios must precede .menu-panels as siblings for the CSS tab pattern -->
+        <input class="tab-input" type="radio" id="tab-pourover" name="menu-tab" checked />
+        <input class="tab-input" type="radio" id="tab-espresso" name="menu-tab" />
+        <input class="tab-input" type="radio" id="tab-cold" name="menu-tab" />
+
+        <div class="section-head menu-head">
+          <p class="eyebrow mono eyebrow-copper">THE MENU</p>
+          <h2>Nothing on it is an accident.</h2>
+        </div>
+
+        <div class="tab-bar" role="group" aria-label="Menu categories">
+          <label class="tab-pill" for="tab-pourover">Pour-Over Reserve</label>
+          <label class="tab-pill" for="tab-espresso">Espresso Architecture</label>
+          <label class="tab-pill" for="tab-cold">Cold Extraction</label>
+        </div>
+
+        <div class="menu-panels">
+          <!-- Panel: Pour-Over -->
+          <div class="menu-panel" id="panel-pourover">
+            <details class="menu-item">
+              <summary>
+                <span class="item-line">
+                  <span class="item-name">Panama Boquete Geisha (Natural)</span>
+                  <span class="item-price mono">$16.00</span>
+                </span>
+                <span class="item-notes mono">Bergamot, Jasmine, White Peach | 1,950 MASL</span>
+              </summary>
+              <div class="item-specs">
+                <p>
+                  <strong>Farm:</strong> Finca La Esmeralda, single estate. <strong>Roast:</strong>
+                  11.5% development, dropped at 201°C, rested 21 days.
+                  <strong>Brew:</strong> V60, 22g dose, 1:16 ratio, 94°C, TDS verified at 1.38%.
+                </p>
+              </div>
+            </details>
+
+            <details class="menu-item">
+              <summary>
+                <span class="item-line">
+                  <span class="item-name">Colombia El Paraíso Thermal Shock</span>
+                  <span class="item-price mono">$14.00</span>
+                </span>
+                <span class="item-notes mono">Lychee, Rosewater, Cacao Nib | 1,800 MASL</span>
+              </summary>
+              <div class="item-specs">
+                <p>
+                  <strong>Producer:</strong> Diego Bermúdez. <strong>Process:</strong> thermal
+                  shock washing, 48h anaerobic fermentation. <strong>Brew:</strong> Origami, 20g
+                  dose, 1:16.5 ratio, 93°C, TDS 1.35%.
+                </p>
+              </div>
+            </details>
+
+            <details class="menu-item">
+              <summary>
+                <span class="item-line">
+                  <span class="item-name">Ethiopia Yirgacheffe Anaerobic</span>
+                  <span class="item-price mono">$12.50</span>
+                </span>
+                <span class="item-notes mono">Blood Orange, Honey, Earl Grey | 2,100 MASL</span>
+              </summary>
+              <div class="item-specs">
+                <p>
+                  <strong>Region:</strong> Gedeb, Gedeo Zone. <strong>Process:</strong> 72-hour
+                  anaerobic natural, dried 18 days on raised beds. <strong>Brew:</strong> Chemex,
+                  25g dose, 1:16 ratio, 95°C, TDS 1.32%.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <!-- Panel: Espresso -->
+          <div class="menu-panel" id="panel-espresso">
+            <details class="menu-item">
+              <summary>
+                <span class="item-line">
+                  <span class="item-name">The Signature Cortado (A2 Grass-Fed / House Macadamia)</span>
+                  <span class="item-price mono">$9.50</span>
+                </span>
+                <span class="item-notes mono">Dark Chocolate, Toasted Hazelnut, Velvety Crema</span>
+              </summary>
+              <div class="item-specs">
+                <p>
+                  <strong>Blend:</strong> 70% Brazil Cerrado, 30% Yemen Haimi. <strong>Shot:</strong>
+                  18g in, 36g out, 28 seconds. <strong>Milk:</strong> A2 grass-fed or house
+                  macadamia, steamed to 55°C — never hotter.
+                </p>
+              </div>
+            </details>
+
+            <details class="menu-item">
+              <summary>
+                <span class="item-line">
+                  <span class="item-name">Single-Origin Ristretto — Huila Reserve</span>
+                  <span class="item-price mono">$7.00</span>
+                </span>
+                <span class="item-notes mono">Molasses, Black Cherry, Cane Sugar | 1,750 MASL</span>
+              </summary>
+              <div class="item-specs">
+                <p>
+                  <strong>Shot:</strong> 18g in, 30g out, 30 seconds, 92.5°C. Served with a
+                  sparkling-water palate cleanser and tasting card.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <!-- Panel: Cold -->
+          <div class="menu-panel" id="panel-cold">
+            <details class="menu-item">
+              <summary>
+                <span class="item-line">
+                  <span class="item-name">18-Hour Slow-Drip Cold Tower</span>
+                  <span class="item-price mono">$11.00</span>
+                </span>
+                <span class="item-notes mono">Cane Sugar, Plum, Dessert Wine Finish</span>
+              </summary>
+              <div class="item-specs">
+                <p>
+                  <strong>Method:</strong> single-drip tower, one drop every 1.8 seconds, 18-hour
+                  extraction over the Kenya Nyeri lot. Served neat over a single clear cube.
+                </p>
+              </div>
+            </details>
+
+            <details class="menu-item">
+              <summary>
+                <span class="item-line">
+                  <span class="item-name">Flash-Brewed Geisha, Chilled to 4°C</span>
+                  <span class="item-price mono">$14.00</span>
+                </span>
+                <span class="item-notes mono">White Peach, Bergamot, Honeysuckle | 1,950 MASL</span>
+              </summary>
+              <div class="item-specs">
+                <p>
+                  <strong>Method:</strong> brewed hot at 1:8 concentration directly over ice to
+                  lock aromatics, then held at 4°C. Same lot as the hot pour-over — taste what
+                  temperature does.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ The Space ============ -->
+      <section class="section" id="space">
+        <div class="space-grid">
+          <div class="space-copy">
+            <p class="eyebrow mono">THE SPACE</p>
+            <h2>Designed to be heard by being silent.</h2>
+            <p>
+              Acoustic-treated walls, no music, no espresso grinder chatter during tastings, no
+              laptops at the bar. The room is engineered for one thing: paying attention to what
+              you&rsquo;re drinking. Every seat faces the brew bar or the light.
+            </p>
+            <a class="btn btn-dark btn-lg" href="#reserve-modal">
+              Book a 45-Minute Guided Tasting Flight ($45)
+            </a>
+          </div>
+
+          <div class="space-photos">
+            <img
+              class="photo-large"
+              src="https://images.pexels.com/photos/40756939/pexels-photo-40756939.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+              alt="Minimalist marble coffee bar with warm lighting and a lone barista"
+              width="940" height="650" loading="lazy"
+            />
+            <img
+              class="photo-small"
+              src="https://images.pexels.com/photos/31023525/pexels-photo-31023525.png?auto=compress&cs=tinysrgb&h=650&w=940"
+              alt="Single glass cup of dark coffee on a reflective minimalist surface"
+              width="940" height="650" loading="lazy"
+            />
+            <img
+              class="photo-small"
+              src="https://images.pexels.com/photos/12155110/pexels-photo-12155110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+              alt="Sleek espresso machine and grinder in a contemporary café setting"
+              width="940" height="650" loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Footer / Visit ============ -->
+      <footer class="site-footer" id="visit">
+        <p class="footer-statement">Coffee, taken seriously.</p>
+
+        <div class="footer-grid">
+          <div>
+            <h3 class="mono">FLAGSHIP</h3>
+            <address>
+              14 Ledger Lane, Suite B<br />
+              Portland, OR 97209
+            </address>
+            <p class="hours mono">TUE–SUN 08:00–17:00<br />TASTINGS 10:00 &amp; 14:00</p>
+          </div>
+
+          <div>
+            <h3 class="mono">THE ALLOCATION LIST</h3>
+            <p class="footer-note">
+              New microlots sell out in days. List members get first access before anything is
+              published.
+            </p>
+            <form class="newsletter" method="get" action="#top">
+              <label class="visually-hidden" for="email">Email address</label>
+              <input
+                id="email"
+                type="email"
+                name="email"
+                placeholder="you@domain.com"
+                autocomplete="email"
+                required
+              />
+              <button class="btn btn-copper" type="submit">Join</button>
+            </form>
+          </div>
+
+          <div>
+            <h3 class="mono">ELSEWHERE</h3>
+            <a class="footer-link" href="#top">Wholesale Inquiries</a>
+            <a class="footer-link" href="#top">Current Microlots</a>
+            <a class="footer-link" href="#top">Sourcing Reports</a>
+            <a class="footer-link" href="#top">Press Kit</a>
+          </div>
+        </div>
+
+        <p class="footer-legal mono">© 2026 CUPRUM ROASTERY CO. ALL RIGHTS RESERVED.</p>
+      </footer>
+    </main>
+
+    <!-- ============ Modal: Reserve a Tasting (:target) ============ -->
+    <div class="modal" id="reserve-modal" role="dialog" aria-modal="true" aria-labelledby="reserve-title">
+      <a class="modal-backdrop" href="#close" aria-label="Close dialog"></a>
+      <div class="modal-panel">
+        <a class="modal-close" href="#close" aria-label="Close dialog">&times;</a>
+        <p class="eyebrow mono">GUIDED TASTING FLIGHT — $45 / GUEST</p>
+        <h2 id="reserve-title" class="modal-title">Reserve your seat at the bar.</h2>
+        <p class="modal-sub">
+          45 minutes. Five microlots. One host who knows every farm on the tray.
+        </p>
+        <form class="modal-form" method="get" action="#close">
+          <div class="field">
+            <label for="rsv-name">Full name</label>
+            <input id="rsv-name" type="text" name="name" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="rsv-email">Email address</label>
+            <input
+              id="rsv-email"
+              type="email"
+              name="email"
+              placeholder="you@domain.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="rsv-date">Date</label>
+              <input id="rsv-date" type="date" name="date" required />
+            </div>
+            <div class="field">
+              <label for="rsv-slot">Session</label>
+              <select id="rsv-slot" name="slot" required>
+                <option value="morning" selected>Morning — 10:00</option>
+                <option value="afternoon">Afternoon — 14:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="rsv-guests">Guests</label>
+            <select id="rsv-guests" name="guests" required>
+              <option value="1" selected>1 guest — $45</option>
+              <option value="2">2 guests — $90</option>
+              <option value="3">3 guests — $135</option>
+              <option value="4">4 guests — $180</option>
+            </select>
+          </div>
+          <button class="btn btn-copper btn-block" type="submit">Confirm Reservation</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
